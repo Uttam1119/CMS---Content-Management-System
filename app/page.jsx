@@ -1,7 +1,5 @@
-import Image from "next/image";
+import { Button } from "@/components/ui/button";
 
 export default function Home() {
-  return (
-    <div>hi.. i m learning</div>
-  );
+  return <Button variant={"primary"}>hii.. click me please aaahhhh</Button>;
 }
